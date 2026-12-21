@@ -1,0 +1,15 @@
+name: Tadle test
+on: [push]
+jobs:
+  passes:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "All good"
+  fails:
+    runs-on: ubuntu-latest
+    steps:
+      - run: exit 1
+  slow:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 1200
